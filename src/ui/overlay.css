@@ -1,0 +1,113 @@
+/* src/ui/overlay.css */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+}
+
+#stock-analysis-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(18px);
+  background: rgba(0, 0, 0, 0.35);
+  color: #f9fafb;
+}
+
+.overlay-panel {
+  width: 90vw;
+  height: 80vh;
+  max-width: 1200px;
+  border-radius: 18px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  padding: 20px 24px;
+}
+
+.overlay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.overlay-title-main {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.overlay-title-sub {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.overlay-close-btn {
+  background: rgba(31, 41, 55, 0.9);
+  border: 1px solid rgba(75, 85, 99, 0.8);
+  color: #e5e7eb;
+  border-radius: 999px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.overlay-close-btn:hover {
+  background: rgba(55, 65, 81, 0.95);
+}
+
+.overlay-content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 16px;
+  overflow: hidden;
+}
+
+.overlay-left {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.overlay-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.card {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 12px;
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.card-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  margin-bottom: 6px;
+}
+
+.signal-main {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.signal-sub {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-top: 2px;
+}
